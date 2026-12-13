@@ -1,0 +1,96 @@
+[
+    {
+        "name": "AirPods Pro 3",
+        "category": "gadgets",
+        "price": "199.99",
+        "stock": 10,
+        "image": "products\/XiBfj4lxrST34cVOe886chpTxTkvrXmd1AM7PTsW.jpg",
+        "images": []
+    },
+    {
+        "name": "iPhone 14 Pro Max",
+        "category": "electronics",
+        "price": "800.00",
+        "stock": 20,
+        "image": "products\/4TxYtWfm83Ox9TifVmlqQqBNiEBBtNECgwDyH4yY.jpg",
+        "images": []
+    },
+    {
+        "name": "Nintendo Switch Lite ",
+        "category": "electronics",
+        "price": "199.99",
+        "stock": 10,
+        "image": "products\/1TEWcKLiTNlAAh9JXC9JXIlYaHhuIkIgTLS0OfJj.jpg",
+        "images": []
+    },
+    {
+        "name": "Apple Watch",
+        "category": "wearables",
+        "price": "499.99",
+        "stock": 10,
+        "image": "products\/2yclqDfqMutkWQRPLeaYPB8Xs5XNfvuWEpp5cwjA.jpg",
+        "images": []
+    },
+    {
+        "name": "Macbook pro",
+        "category": "electronics",
+        "price": "2299.99",
+        "stock": 10,
+        "image": "products\/ERBsPXj4bs4jwuaztuZMNsRW4oA1Az2ikMiJE3W1.png",
+        "images": []
+    },
+    {
+        "name": "Test",
+        "category": "electronics",
+        "price": "1.00",
+        "stock": 16,
+        "image": "products\/BvorhWiLHEdyUyE0sMqmH1aMvmUkqGxwTVVbXMTG.jpg",
+        "images": []
+    },
+    {
+        "name": "Macbook",
+        "category": "electronics",
+        "price": "2500.00",
+        "stock": 9,
+        "image": "products\/4bb3d956-029b-4c4d-aeac-03d4d51bac71.webp",
+        "images": []
+    },
+    {
+        "name": "Iphone 18 Pro Max",
+        "category": "electronics",
+        "price": "1699.00",
+        "stock": 10,
+        "image": "products\/77930ce7-fdd2-448e-959d-cb0e7364be2e.webp",
+        "images": [
+            {
+                "path": "products\/3ee733fe-ebf1-41f1-9719-5bd03d7dc6c5.webp",
+                "sort_order": 0
+            },
+            {
+                "path": "products\/bc655288-8aa8-4287-8d9c-d34ec8a6ea13.webp",
+                "sort_order": 1
+            }
+        ]
+    },
+    {
+        "name": "Iphone 18 Pro Max",
+        "category": "electronics",
+        "price": "1699.00",
+        "stock": 10,
+        "image": "products\/e30ff9e1-2bc0-4755-903b-942eca83e8df.webp",
+        "images": [
+            {
+                "path": "products\/9e14c233-8b37-409d-abbf-de39078cfe7e.webp",
+                "sort_order": 0
+            },
+            {
+                "path": "products\/89ccd032-570c-43a3-97f3-99503935b983.webp",
+                "sort_order": 1
+            },
+            {
+                "path": "products\/a0e7d006-9e24-48b1-ac57-50ab80e37df6.webp",
+                "sort_order": 2
+            }
+        ]
+    }
+]
