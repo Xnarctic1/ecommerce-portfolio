@@ -3,16 +3,35 @@
 ![STORE E-commerce Platform](store-portfolio-showcase.png)
 ## Live Demo
 
-[Explore STORE](https://p01--store--7bd8h2fj5pd2.code.run/products)
+**[Launch STORE](https://p01--store--7bd8h2fj5pd2.code.run/products)**
 
-This is a portfolio demonstration application.
-Payments are processed using Stripe in test mode.
-No real transactions take place.
-Please use fictional personal information.
+A full-stack e-commerce application built with Laravel,
+Livewire, MySQL and Stripe.
 
-Test card: 4242 4242 4242 4242
-Expiry: Any future date
-CVC: Any three digits
+### Try it yourself
+
+- Browse, search and filter products.
+- Register a customer account.
+- Add products to your shopping cart.
+- Complete a simulated payment using Stripe Checkout.
+- View your order history and account dashboard.
+
+### Test Payment Details
+
+| Field | Value |
+|---|---|
+| Card number | 4242 4242 4242 4242 |
+| Expiry date | Any future date |
+| CVC | Any three digits |
+
+### Demo Notice
+
+This application is a personal portfolio project.
+All payments use Stripe test mode.
+No real payments or product deliveries take place.
+Please use fictional personal and shipping information.
+
+Email delivery is disabled in this demo environment.
 
 [![CI checks](https://github.com/Xnarctic1/ecommerce-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/Xnarctic1/ecommerce-portfolio/actions/workflows/tests.yml)
 
