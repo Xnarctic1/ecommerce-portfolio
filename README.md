@@ -1,6 +1,18 @@
 # STORE — Ecommerce Application
 
 ![STORE E-commerce Platform](store-portfolio-showcase.png)
+## Live Demo
+
+[Explore STORE](https://p01--store--7bd8h2fj5pd2.code.run/products)
+
+This is a portfolio demonstration application.
+Payments are processed using Stripe in test mode.
+No real transactions take place.
+Please use fictional personal information.
+
+Test card: 4242 4242 4242 4242
+Expiry: Any future date
+CVC: Any three digits
 
 [![CI checks](https://github.com/Xnarctic1/ecommerce-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/Xnarctic1/ecommerce-portfolio/actions/workflows/tests.yml)
 
