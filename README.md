@@ -226,7 +226,7 @@ The suite currently covers authentication, account settings, storefront access, 
 - Expand automated tests for carts, order ownership, payment webhooks, retries, and stock updates.
 - Improve the wishlist's mobile grid and complete a keyboard/accessibility review.
 - Finish migrating the remaining inline styles and consolidate repeated UI patterns.
-- Add realistic demo seed data, project screenshots, and a hosted demonstration.
+- Add a dedicated database seeder for realistic demo products.
 
 These are planned improvements, not completed features.
 
