@@ -1,5 +1,7 @@
 # STORE — Ecommerce Application
 
+![STORE E-commerce Platform](store-portfolio-showcase.png)
+
 [![CI checks](https://github.com/Xnarctic1/ecommerce-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/Xnarctic1/ecommerce-portfolio/actions/workflows/tests.yml)
 
 A full-stack ecommerce portfolio project built with Laravel and Livewire. Customers can discover products, save favourites, manage a cart, and pay through Stripe Checkout. Administrators manage the catalogue, stock, and orders through a separate dashboard.
