@@ -77,7 +77,7 @@ new #[Layout('layouts.public')] #[Title('Products')] class extends Component
         <section class="products-header">
             <div>
                 <p class="products-kicker">
-                    Store
+                    The collection
                 </p>
 
                 <h1 class="products-title">
@@ -85,12 +85,12 @@ new #[Layout('layouts.public')] #[Title('Products')] class extends Component
                 </h1>
 
                 <p class="products-subtitle">
-                    Browse the latest pieces, filter by category and find exactly what you are looking for.
+                    Explore the latest arrivals or narrow your search by category.
                 </p>
             </div>
 
             <div class="products-count">
-                {{ $this->products->total() }} products
+                {{ $this->products->total() }} {{ Str::plural('product', $this->products->total()) }}
             </div>
         </section>
 

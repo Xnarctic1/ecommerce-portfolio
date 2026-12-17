@@ -17,6 +17,7 @@
 @import './pages/wishlist.css';
 @import './components/product-image.css';
 @import './themes/store.css';
+@import './collection.css';
 
 @source '../views';
 @source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';

@@ -224,7 +224,7 @@ The suite currently covers authentication, account settings, storefront access, 
 
 - Define stock reservation or recovery for the case where stock becomes unavailable between starting checkout and completing payment.
 - Expand automated tests for carts, order ownership, payment webhooks, retries, and stock updates.
-- Improve the wishlist's mobile grid and complete a keyboard/accessibility review.
+- Complete a keyboard and accessibility review across screen sizes.
 - Finish migrating the remaining inline styles and consolidate repeated UI patterns.
 - Add a dedicated database seeder for realistic demo products.
 

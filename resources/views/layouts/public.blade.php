@@ -13,6 +13,7 @@
 </head>
 
 <body class="store-layout">
+    <a class="store-skip" href="#store-content">Skip to content</a>
     @php
         $cart = session()->get('cart', []);
         $cartCount = collect($cart)->sum('quantity');
@@ -320,7 +321,16 @@
         </nav>
     </header>
 
-    {{ $slot }}
+    <main id="store-content">{{ $slot }}</main>
+
+    <footer class="store-footer">
+        <span>© {{ date('Y') }} STORE</span>
+        <a href="{{ route('products') }}">Products</a>
+        <a href="{{ route('cart') }}">Cart</a>
+        <a href="{{ auth()->check() ? route('account') : route('login') }}">
+            {{ auth()->check() ? 'My account' : 'Log in' }}
+        </a>
+    </footer>
 
     @livewireScripts
     @fluxScripts

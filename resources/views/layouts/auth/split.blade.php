@@ -5,7 +5,7 @@
     @include('partials.head')
 </head>
 
-<body
+<body class="store-auth"
     style="
         margin: 0;
         min-height: 100vh;
