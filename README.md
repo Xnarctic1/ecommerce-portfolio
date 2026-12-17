@@ -1,6 +1,7 @@
 # STORE — Ecommerce Application
 
-![STORE E-commerce Platform](store-portfolio-showcase.png)
+![STORE product catalogue with category filters, sorting and four colourful product cards](store-portfolio-showcase.png)
+
 ## Live Demo
 
 **[Launch STORE](https://p01--store--7bd8h2fj5pd2.code.run/products)**

@@ -109,7 +109,7 @@ body h1 { letter-spacing: -.04em; text-wrap: balance; }
     z-index: -1;
 }
 .products-header > div:first-child { width: 60%; }
-.store-layout .products-page .products-header .products-title { color: #fffdf6 !important; }
+#store-content .products-page .products-header .products-title { color: #fffdf6 !important; }
 #store-content .products-header .products-kicker { color: #a1e8d5 !important; letter-spacing: .18em; }
 .store-layout .products-page .products-header .products-subtitle { color: #d6efeb !important; }
 .products-page .products-count {
