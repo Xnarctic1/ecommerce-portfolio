@@ -318,15 +318,8 @@ new #[Layout('layouts.public')] #[Title('Product')] class extends Component
         "
     >
     @php
-    $additionalImages = $product->images->pluck('path');
-    if ($additionalImages->isEmpty() && $product->image) {
-        $demo = collect(json_decode(file_get_contents(database_path('demo-catalogue-images.json')), true))
-            ->firstWhere('image', $product->image);
-        $additionalImages = collect($demo['images'] ?? [])->pluck('path');
-    }
-
     $galleryPaths = collect([$product->image])
-        ->concat($additionalImages)
+        ->concat($product->images->pluck('path'))
         ->filter()
         ->unique()
         ->values();
