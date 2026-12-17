@@ -5,7 +5,16 @@
         "price": "199.99",
         "stock": 10,
         "image": "products\/XiBfj4lxrST34cVOe886chpTxTkvrXmd1AM7PTsW.jpg",
-        "images": []
+        "images": [
+            {
+                "path": "products\/demo-earbuds-angle.webp",
+                "sort_order": 0
+            },
+            {
+                "path": "products\/demo-earbuds-detail.webp",
+                "sort_order": 1
+            }
+        ]
     },
     {
         "name": "iPhone 14 Pro Max",
@@ -13,7 +22,16 @@
         "price": "800.00",
         "stock": 20,
         "image": "products\/4TxYtWfm83Ox9TifVmlqQqBNiEBBtNECgwDyH4yY.jpg",
-        "images": []
+        "images": [
+            {
+                "path": "products\/demo-purple-phone-angle.webp",
+                "sort_order": 0
+            },
+            {
+                "path": "products\/demo-purple-phone-detail.webp",
+                "sort_order": 1
+            }
+        ]
     },
     {
         "name": "Nintendo Switch Lite ",
@@ -21,7 +39,16 @@
         "price": "199.99",
         "stock": 10,
         "image": "products\/1TEWcKLiTNlAAh9JXC9JXIlYaHhuIkIgTLS0OfJj.jpg",
-        "images": []
+        "images": [
+            {
+                "path": "products\/demo-graphite-console-angle.webp",
+                "sort_order": 0
+            },
+            {
+                "path": "products\/demo-graphite-console-detail.webp",
+                "sort_order": 1
+            }
+        ]
     },
     {
         "name": "Apple Watch",
@@ -29,7 +56,16 @@
         "price": "499.99",
         "stock": 10,
         "image": "products\/2yclqDfqMutkWQRPLeaYPB8Xs5XNfvuWEpp5cwjA.jpg",
-        "images": []
+        "images": [
+            {
+                "path": "products\/demo-watch-angle.webp",
+                "sort_order": 0
+            },
+            {
+                "path": "products\/demo-watch-detail.webp",
+                "sort_order": 1
+            }
+        ]
     },
     {
         "name": "Macbook pro",
@@ -37,7 +73,16 @@
         "price": "2299.99",
         "stock": 10,
         "image": "products\/ERBsPXj4bs4jwuaztuZMNsRW4oA1Az2ikMiJE3W1.png",
-        "images": []
+        "images": [
+            {
+                "path": "products\/demo-dark-laptop-angle.webp",
+                "sort_order": 0
+            },
+            {
+                "path": "products\/demo-dark-laptop-detail.webp",
+                "sort_order": 1
+            }
+        ]
     },
     {
         "name": "Test",
@@ -45,7 +90,16 @@
         "price": "1.00",
         "stock": 16,
         "image": "products\/BvorhWiLHEdyUyE0sMqmH1aMvmUkqGxwTVVbXMTG.jpg",
-        "images": []
+        "images": [
+            {
+                "path": "products\/demo-gold-console-angle.webp",
+                "sort_order": 0
+            },
+            {
+                "path": "products\/demo-gold-console-detail.webp",
+                "sort_order": 1
+            }
+        ]
     },
     {
         "name": "Macbook",
@@ -53,7 +107,16 @@
         "price": "2500.00",
         "stock": 9,
         "image": "products\/4bb3d956-029b-4c4d-aeac-03d4d51bac71.webp",
-        "images": []
+        "images": [
+            {
+                "path": "products\/demo-silver-laptop-angle.webp",
+                "sort_order": 0
+            },
+            {
+                "path": "products\/demo-silver-laptop-detail.webp",
+                "sort_order": 1
+            }
+        ]
     },
     {
         "name": "Iphone 18 Pro Max",

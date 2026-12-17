@@ -64,3 +64,20 @@ test('checkout rejects unavailable saved cart items before contacting Stripe', f
     $page->call('checkout')->assertHasErrors(['stock'])->assertNoRedirect();
     $this->assertDatabaseCount('orders', 0);
 })->with([false, true]);
+
+test('demo products show their bundled gallery until an admin supplies images', function () {
+    $items = json_decode(file_get_contents(database_path('demo-catalogue-images.json')), true);
+    foreach ($items as $item) {
+        $this->product->update(['image' => $item['image']]);
+        $response = $this->get(route('products.show', $this->product))->assertOk();
+        expect($item['images'])->toHaveCount(count(array_unique(array_column($item['images'], 'path'))));
+        foreach ($item['images'] as $image) {
+            $response->assertSee(basename($image['path']));
+        }
+    }
+
+    $this->product->images()->create(['path' => 'products/custom.webp', 'sort_order' => 0]);
+    $this->get(route('products.show', $this->product))
+        ->assertSee('custom.webp')
+        ->assertDontSee(basename($item['images'][0]['path']));
+});
