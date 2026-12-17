@@ -40,6 +40,12 @@ new #[Layout('layouts.admin')] class extends Component
             'galleryImages.*' => ['image', 'max:2048'],
         ]);
 
+        if (($this->image || $this->galleryImages) && (! function_exists('imagewebp') || ! function_exists('imagecreatefromwebp'))) {
+            $this->addError($this->image ? 'image' : 'galleryImages', 'Image uploads require WebP support on the server. No changes were saved.');
+
+            return;
+        }
+
         $imagePath = null;
 
     if ($this->image) {

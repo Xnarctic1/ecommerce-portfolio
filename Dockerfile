@@ -10,6 +10,7 @@ RUN apt-get update && apt-get install -y \
     ca-certificates \
     libzip-dev \
     libpng-dev \
+    libwebp-dev \
     libjpeg62-turbo-dev \
     libfreetype6-dev \
     libonig-dev \
@@ -19,7 +20,7 @@ RUN apt-get update && apt-get install -y \
 
 # Install PHP extensions
 RUN docker-php-ext-configure gd \
-    --with-freetype --with-jpeg \
+    --with-freetype --with-jpeg --with-webp \
     && docker-php-ext-install -j2 \
     pdo_mysql \
     pdo_sqlite \
@@ -29,6 +30,9 @@ RUN docker-php-ext-configure gd \
     gd \
     intl \
     pcntl
+
+# Gallery uploads require both WebP decoding and encoding.
+RUN php -r 'exit(function_exists("imagecreatefromwebp") && function_exists("imagewebp") ? 0 : 1);'
 
 # Install Composer
 COPY --from=composer:2 /usr/bin/composer /usr/bin/composer

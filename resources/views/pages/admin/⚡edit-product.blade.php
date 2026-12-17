@@ -55,6 +55,12 @@ new #[Layout('layouts.admin')] #[Title('Edit Product')] class extends Component
             'galleryImages.*' => ['image', 'max:2048'],
         ]);
 
+        if ($this->galleryImages && (! function_exists('imagewebp') || ! function_exists('imagecreatefromwebp'))) {
+            $this->addError('galleryImages', 'Gallery uploads require WebP support on the server. No changes were saved.');
+
+            return;
+        }
+
         $existingCount = $this->product->images()->count();
         if ($existingCount + count($this->galleryImages) > 8) {
             $this->addError(
